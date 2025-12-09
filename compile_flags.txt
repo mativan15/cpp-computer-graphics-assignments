@@ -1,0 +1,17 @@
+# Used by clangd (and compatible tools) for IntelliSense. Paths are relative to OwnProjects.
+# When you add a new Project_XX with local headers, add: -IProject_XX
+-std=c++17
+-I../include
+-I../deps
+-I../deps/glm
+-IProject_00
+-IProject_01
+-IProject_02
+-IProject_03
+-IProject_04
+-IProject_05
+-IProject_06
+-IProject_07
+-IProject_08
+-IProject_09
+-Ihw0-glfw
